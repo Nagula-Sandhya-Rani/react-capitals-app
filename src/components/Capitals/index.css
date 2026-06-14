@@ -1,0 +1,69 @@
+.capitals-app-container {
+  background-color: #93c5fd;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.capitals-card {
+  background-color: #f8fafc;
+  width: 450px;
+  padding: 30px;
+  border-radius: 12px;
+  font-family: 'Roboto';
+}
+
+.heading {
+  color: #323f4b;
+}
+
+.options-container {
+  display: flex;
+  align-items: center;
+}
+
+.drop-down-list {
+  border-radius: 5px;
+  border: 2px solid #cbd2d9;
+  width: 140px;
+  height: 30px;
+  padding: 2px;
+  color: #000000;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.qn {
+  color: #1e293b;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.country {
+  color: #323f4b;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+@media (max-width: 767px) {
+  .capitals-card {
+    width: 90%;
+    max-width: 450px;
+    padding: 20px;
+  }
+  .heading {
+    font-size: 20px;
+  }
+  .drop-down-list {
+    width: 100px;
+  }
+
+  .qn {
+    font-size: 12px;
+  }
+
+  .country {
+    font-size: 18px;
+  }
+}
